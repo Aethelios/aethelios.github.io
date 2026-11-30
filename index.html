@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Mohamed Amine Ghorbali — Software Engineer specializing in AI/ML, deep learning, and NLP. Building intelligent systems and pushing the field forward.">
+    <meta name="description" content="Mohamed Amine Ghorbali is a software engineer focused on applied AI, machine learning, and production systems.">
     <meta name="author" content="Mohamed Amine Ghorbali">
 
-    <title>Mohamed Amine Ghorbali — Software Engineer &amp; AI/ML</title>
+    <title>Mohamed Amine Ghorbali — Software Engineer, Applied AI</title>
 
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,9 +26,10 @@
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#volunteering">Volunteering</a></li>
         </ul>
         <div class="nav-right">
-          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
             <!-- Sun icon (shown in light mode) -->
             <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <circle cx="12" cy="12" r="5"/>
@@ -39,7 +40,7 @@
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
             </svg>
           </button>
-          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu">
+          <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu" aria-controls="nav-links" aria-expanded="false">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -54,7 +55,7 @@
         <div class="hero-content fade-in">
           <h1>Mohamed Amine Ghorbali</h1>
           <p class="hero-bio">
-            Software Engineer specializing in AI/ML, passionate about building intelligent systems, exploring deep learning and NLP, and contributing to pushing the field forward.
+            Software engineer focused on applied AI and machine learning. I build end-to-end systems, from retrieval and language models to real-time voice and computer vision applications.
           </p>
           <div class="social-links">
             <!-- Email -->
@@ -93,7 +94,7 @@
           </a>
         </div>
         <div class="hero-photo fade-in">
-          <img src="images/MohamedAmineGhorbali.jpg" alt="Mohamed Amine Ghorbali — profile photo" loading="lazy">
+          <img src="images/MohamedAmineGhorbali.jpg" alt="Mohamed Amine Ghorbali" fetchpriority="high">
         </div>
       </section>
 
@@ -106,7 +107,7 @@
             <h3>AI Research & Engineering Intern — Solvinya Group</h3>
             <span class="timeline-date">Jan 2026 – Jul 2026</span>
           </div>
-          <p>Designed and developed three production-oriented AI microservices for Hirevyn, an AI-powered HR/recruitment platform, using locally-hosted LLMs to meet strict data-privacy requirements.</p>
+          <p>Designed and developed three AI microservices for Hirevyn, an HR platform, using locally hosted language models to support data privacy.</p>
           <ul>
             <li>Built a hybrid RAG-based HR policy assistant combining BM25 sparse retrieval, dense embeddings, RRF fusion, and cross-encoder re-ranking, achieving 86.7% Recall@5 with citation-backed source passages.</li>
             <li>Designed an asynchronous resume analysis engine (FastAPI + Celery) that parses PDF/DOCX resumes into structured Pydantic schemas and generates candidate scoring, interview prep questions, and study flashcards via local LLM inference — reaching 87.4% field-level parsing accuracy and 95.8% JSON schema adherence.</li>
@@ -119,12 +120,12 @@
             <h3>Software Engineer Intern — Confledis SAS</h3>
             <span class="timeline-date">Jul 2025 – Sep 12, 2025 · Remote, France</span>
           </div>
-          <p>Working on a teleconsultation and patient follow-up platform, focused on full-stack serverless architecture and scalable cloud deployment.</p>
+          <p>Contributed to a teleconsultation and patient follow-up platform, working across backend services, cloud deployment, and responsive web and mobile interfaces.</p>
           <ul>
-            <li>Implementing scalable backend services using AWS Amplify, Lambdas, and RDS with Django REST APIs.</li>
-            <li>Building responsive and cross-platform UIs with React and Ionic for seamless patient and doctor interaction.</li>
-            <li>Architected CI/CD pipelines and automated testing workflows to streamline deployment across staging and production environments.</li>
-            <li>Refactoring legacy code to improve maintainability and performance.</li>
+            <li>Implemented backend services with AWS Amplify, Lambda, RDS, and Django REST APIs.</li>
+            <li>Built responsive interfaces with React and Ionic for patient and clinician workflows.</li>
+            <li>Set up CI/CD pipelines and automated tests for staging and production deployments.</li>
+            <li>Refactored legacy code to improve maintainability and performance.</li>
           </ul>
         </div>
 
@@ -290,13 +291,17 @@
 
     <!-- ===== FOOTER ===== -->
     <footer>
-      <p>&copy; 2025 Mohamed Amine Ghorbali · Built with care</p>
+      <p>&copy; <span id="copyright-year">2026</span> Mohamed Amine Ghorbali · Built with care</p>
       <p>Find my work on <a href="https://github.com/aethelios" target="_blank" rel="noopener">GitHub</a></p>
     </footer>
 
     <!-- ===== SCRIPTS ===== -->
     <script>
+      // Keep animated content visible if JavaScript or IntersectionObserver is unavailable.
+      document.documentElement.classList.add('js');
+
       // --- Dark Mode Toggle ---
+      document.getElementById('copyright-year').textContent = new Date().getFullYear();
       const themeToggle = document.getElementById('theme-toggle');
       const root = document.documentElement;
       const stored = localStorage.getItem('theme');
@@ -328,32 +333,38 @@
       const navLinks = document.getElementById('nav-links');
 
       hamburger.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
+        const isOpen = navLinks.classList.toggle('open');
+        hamburger.setAttribute('aria-expanded', String(isOpen));
       });
 
       // Close mobile nav when a link is clicked
       navLinks.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
           navLinks.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
         });
       });
 
       // --- Fade-in on Scroll (Intersection Observer) ---
       const fadeElements = document.querySelectorAll('.fade-in, .fade-in-children');
 
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.1,
+          rootMargin: '0px 0px -40px 0px'
         });
-      }, {
-        threshold: 0.1,
-        rootMargin: '0px 0px -40px 0px'
-      });
 
-      fadeElements.forEach(el => observer.observe(el));
+        fadeElements.forEach(el => observer.observe(el));
+      } else {
+        fadeElements.forEach(el => el.classList.add('visible'));
+      }
     </script>
   </body>
 </html>
