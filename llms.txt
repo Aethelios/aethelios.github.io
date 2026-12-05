@@ -1,0 +1,31 @@
+# Mohamed Amine Ghorbali
+
+> Software engineer focused on applied AI and machine learning. Builds end-to-end systems from retrieval and language models to real-time voice and computer vision applications.
+
+- Website: https://mohamedamineghorbali.github.io/
+- CV (PDF): https://mohamedamineghorbali.github.io/data/MohamedAmineGhorbali-cv.pdf
+- Email: mghorbali3@gmail.com
+- GitHub: https://github.com/Mohamedamineghorbali
+- LinkedIn: https://www.linkedin.com/in/mohamedamineghorbali/
+- X (Twitter): https://x.com/TheMohamedAmine
+
+## Experience
+
+- **AI Research & Engineering Intern — Solvinya Group** (Jan 2026 – Jul 2026): Designed and developed three AI microservices for Hirevyn (HR platform) using locally hosted LLMs, including a hybrid RAG HR policy assistant (BM25 + dense embeddings + RRF + cross-encoder re-ranking, 86.7% Recall@5), an asynchronous resume analysis engine (FastAPI + Celery + Pydantic, 87.4% field-level parsing accuracy, 95.8% JSON schema adherence), and a real-time voice interview agent over WebSocket/WebRTC (faster-whisper ASR, Silero VAD, Piper TTS).
+- **Software Engineer Intern — Confledis SAS** (Jul 2025 – Sep 12, 2025 · Remote, France): Contributed to a teleconsultation and patient follow-up platform using AWS Amplify, Lambda, RDS, Django REST APIs, React, Ionic, and CI/CD pipelines.
+- **AI Research & Development Intern — ESPRIT University** (Jun 2024 – Jul 2024 · Tunisia): Built a real-time sign language to text translation system using CNNs (>90% accuracy), LSTMs, and Transformer-based seq2seq gloss-to-text decoding.
+- **Software Engineer Intern — CognitionHex** (Jun 2023 – Sep 2023 · Tunis): Engineered Laravel RESTful APIs, optimized MySQL schemas, and integrated payment webhooks for a digital asset e-commerce platform.
+
+## Education
+
+- **ESPRIT – Private Higher School of Engineering and Technology** (Sep 2023 – Jul 2026 · Tunisia): Software Engineering Degree — Specialization in Data Science.
+- **Higher Institute of Computer Science (ISI)** (Sep 2020 – Jun 2023 · Tunisia): Bachelor of Computer Science.
+
+## Selected Projects
+
+- **PneumaTect — AI-Powered Pulmonary Nodule Detection and Classification** (Jan 2025 – May 2025): 3D medical image analysis platform integrating Laravel UI and FastAPI inference with 3D U-Net + CBAM segmentation and 3D CNN classification/risk prediction.
+- **Fine-tuning LLM for Financial Report Analysis & Summarization** (Apr 2024): Fine-tuned LLaMA 2 on SEC 10-K/10-Q filings (91% metric extraction accuracy, 85%+ expert-rated MD&A summary quality).
+
+## Core Skills
+
+Python, Django, FastAPI, React, Ionic, Laravel, AWS, PyTorch, Hugging Face, LLMs / RAG, LoRA / Fine-tuning, NLP, Computer Vision, Celery, WebSocket / WebRTC, MySQL, Vector DBs, REST APIs, Git, Docker, Scrum / Agile.
